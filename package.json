@@ -1,0 +1,25 @@
+{
+  "name": "feishu-tool",
+  "version": "0.1.0",
+  "description": "Playwright-based Feishu MCP server using browser session",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "feishu-mcp": "src/server.js"
+  },
+  "scripts": {
+    "login": "node src/login.js",
+    "server": "node src/server.js",
+    "search": "node src/cli.js search",
+    "fetch": "node src/cli.js fetch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "playwright": "^1.48.0",
+    "turndown": "^7.2.0",
+    "zod": "^4.4.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

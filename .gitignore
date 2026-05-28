@@ -1,0 +1,27 @@
+# --- Sensitive: must never be committed ---
+data/auth/
+data/tenant.json
+data/**/Cookies
+data/**/Cookies-journal
+data/**/*.db
+data/**/Local State
+*.session
+.env
+.env.local
+secrets/
+
+# --- Build / deps ---
+node_modules/
+dist/
+build/
+
+# --- OS / IDE ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# --- Logs ---
+*.log
+logs/
+.attic/
